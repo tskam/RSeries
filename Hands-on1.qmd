@@ -50,7 +50,7 @@ ggplot(data = exam_data,
 In this sub-sections, `columns` function of Quarto is used to split the display area into two equal parts.
 
 :::::: columns
-:::: {.column width="50%"}
+:::: {.column width="45%"}
 The code chunk.
 
 ::: {style="font-size: 1.00em"}
@@ -67,7 +67,7 @@ ggplot(data = exam_data,
 :::
 ::::
 
-::: {.column width="50%"}
+::: {.column width="45%"}
 The plot
 
 ```{r}
